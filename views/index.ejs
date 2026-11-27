@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Know Weather in Your Region</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h1>Know Your city Weather</h1>
+
+        <div class="container">
+
+            <!-- Current Weather -->
+            <div class="weatherflow">
+
+                <p class="brand">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5iR0ZjkgYOMmLA5sZLalf-YTu86L6E1EnA6QEwsug-A&s"
+                        alt="Weather icon">
+                    WeatherFlow
+                </p>
+
+                <h2 class="city">
+                    <%= weather.location.name %>, <%= weather.location.country %>
+                </h2>
+
+                <h2 class="temp">
+                    <%= weather.current.temp_c %> &deg;C
+                </h2>
+
+                <p class="text">
+                    <%= weather.current.condition.text %>
+                </p>
+
+            </div>
+
+            <hr>
+
+            <h3 class="title">Today's weather conditions</h3>
+
+
+            <div class="group">
+
+                <div class="subgroup">
+
+                    <!-- Humidity -->
+                    <div class="box humidity">
+
+                        <p class="metric-label">Humidity</p>
+
+                        <div class="metric-content">
+
+                            <img src="https://cdn-icons-png.flaticon.com/512/6393/6393411.png" alt="Humidity">
+
+                            <h4 class="metric-value">
+                                <%= weather.current.humidity %>%
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Wind Speed -->
+                    <div class="box windspeed">
+
+                        <p class="metric-label">Wind Speed</p>
+
+                        <div class="metric-content">
+
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShHo-J_R4ETg73qIGYtGdF2Ve6gXrI6k6nNGgXBZ_C_w&s"
+                                alt="Wind">
+
+                            <h4 class="metric-value">
+                                <%= weather.current.wind_kph %> km/h
+                            </h4>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Rain -->
+                    <div class="box rainy">
+
+                        <p class="metric-label">Rain</p>
+
+                        <h4 class="metric-value">
+                            <%=weather.current.chance_of_rain%>%
+                        </h4>
+
+                    </div>
+
+                    <!-- UV Index -->
+                    <div class="box uvindex">
+
+                        <p class="metric-label">UV Index</p>
+
+                        <h4 class="metric-value">
+                            <%= weather.current.uv%>
+                        </h4>
+
+                    </div>
+
+                </div>
+
+                <!-- Additional Information -->
+                <div class="rectangle">
+
+                    <div class="additionalinfo">
+                        <!-- Additional weather information can go here -->
+                        <p class="forecast-heading">Hourly forecast</p>
+                        <div class=forecast>
+
+
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
