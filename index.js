@@ -15,7 +15,7 @@ app.use(express.static(path.join(__dirname,"public")));
 app.get("/weather",async(req,res)=>{
 
 try{
-const api="https://api.weatherapi.com/v1/current.json?key=de4589ff24c74a01bf420630262411&q=nagpur&aqi=yes;"
+const api=""
 const response=await fetch(api);
 
 const data= await response.json();
